@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">מארגן משחקים</string>
+    <string name="scan">סריקה</string>
+    <string name="search">חיפוש</string>
+    <string name="status_in_storage">באחסון</string>
+    <string name="status_in_use">בשימוש</string>
+    <string name="sign_out">התנתק</string>
+    <string name="login_google">התחבר עם חשבון גוגל</string>
+    <string name="login">התחבר</string>
+    <string name="list_games">הראה את כל המשחקים</string>
+    <string name="list_games_title">כל המשחקים</string>
+    <string name="add_games">הוסף משחק</string>
+    <string name="storage_organizer">Storage Organizer</string>
+    <string name="game_details">פרטי המשחק</string>
+    <string name="back">חזרה</string>
+    <string name="no_game_found_for">שום משחק לא נמצא עבור: %1$s</string>
+    <string name="saving">שומר...</string>
+    <string name="game_name">שם המשחק</string>
+    <string name="search_scan">חיפוש / סריקה</string>
+    <string name="scanner_error">בעיה בסורק</string>
+    <string name="retry">נסה שנית</string>
+    <string name="cancel">ביטול</string>
+    <string name="open_code_scanner">פותח את הסורק...</string>
+    <string name="scanner_tap_retry">הסורק מוכן... לחץ על נסה שנית...</string>
+    <string name="scan_no_data">אין נתונים בברקוד</string>
+    <string name="scan_canceled">הסריקה בוטלה</string>
+    <string name="scan_error">שגיאת סורק</string>
+    <string name="scan_timeout">תם הזמן לסריקה</string>
+    <string name="scan_not_ready">ממשק הברקוד אינו מוכן. נסה שוב.</string>
+    <string name="scan_failed_code">הסריקה נכשלה (קוד=%1$d)</string>
+    <string name="scan_failed_generic">נכשלה הפעלת הסורק</string>
+    <string name="game_not_found">משחק לא נמצא</string>
+    <string name="save_changes">שמור שינויים</string>
+    <string name="saved_to_downloads">נשמר בתיקיית הורדות ברקודים</string>
+    <string name="failed_to_save_barcode">נכשל לשמור ברקוד</string>
+    <string name="save_to_phone">שמור במכשיר</string>
+    <string name="switched_to_preview">החלף לתצוגת %1$s</string>
+    <string name="use_barcode_kind">השתמש ב%1$s</string>
+    <string name="generating_barcode_preview">יוצר תצוגה מקדימה...</string>
+    <string name="try_again">נסה שנית</string>
+    <string name="no_games_yet">אין משחקים עדיין</string>
+    <string name="add_your_first_game">הוסף את המשחק הראשון בעמוד הוסף משחק</string>
+    <string name="name">שם</string>
+    <string name="barcode">ברקוד</string>
+    <string name="status">סטאטוס</string>
+    <string name="login_continue_google">המשך עם גוגל</string>
+    <string name="login_signed_in">התחברות הצליחה!</string>
+    <string name="login_failed">ההתחברות נכשלה: %1$s</string>
+    <string name="login_failed_generic">ההתחברות נכשלה</string>
+    <string name="search_by_name">חפש לפי שם</string>
+    <string name="scan_barcode">סרוק ברקוד</string>
+    <string name="no_results_for">לא נמצאו תוצאות עבור: “%1$s”</string>
+    <!-- Import UI -->
+    <string name="bulk_actions_title">פעולות מרובות</string>
+    <string name="import_button_label">ייבוא מרובה מקובץ CSV</string>
+    <string name="importing_with_count">מייבא… %1$d</string>
+    <plurals name="import_success_count">
+        <item quantity="one">יובא פריט אחד בהצלחה</item>
+        <item quantity="two">יובאו שני פריטים בהצלחה</item>
+        <item quantity="other">יובאו %1$d פריטים בהצלחה</item>
+    </plurals>
+    <plurals name="import_failed_after_count">
+        <item quantity="one">הייבוא נכשל לאחר פריט אחד</item>
+        <item quantity="two">הייבוא נכשל לאחר שני פריטים</item>
+        <item quantity="other">הייבוא נכשל לאחר %1$d פריטים</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="import_channel_name">ייבוא מרובה</string>
+    <string name="import_notification_title">@string/app_name</string>
+    <string name="import_notification_running">מייבא…</string>
+    <string name="import_notification_running_with_count">מייבא… %1$d</string>
+
+
+</resources>

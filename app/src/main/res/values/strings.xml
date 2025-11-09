@@ -1,0 +1,76 @@
+<resources>
+    <string name="app_name">Storage Organizer</string>
+    <string name="default_web_client_id" translatable="false">
+        204411080827-gfft1c18ds1a47i7uueo6u2j4jinn0gf.apps.googleusercontent.com
+    </string>
+    <string name="scan">Scan</string>
+    <string name="search">Search</string>
+    <string name="status_in_storage">In Storage</string>
+    <string name="status_in_use">In Use</string>
+    <string name="sign_out">Sign out</string>
+    <string name="login_google">Login with Google</string>
+    <string name="login">Login</string>
+    <string name="list_games">Show All Games</string>
+    <string name="list_games_title">All Games</string>
+    <string name="add_games">Add Game</string>
+    <string name="storage_organizer">Storage Organizer</string>
+    <string name="game_details">Game Details</string>
+    <string name="back">Back</string>
+    <string name="no_game_found_for">No game found for: %1$s</string>
+    <string name="saving">Saving…</string>
+    <string name="game_name">Game name</string>
+    <string name="search_scan">Search / Scan</string>
+    <string name="scanner_error">Scanner error</string>
+    <string name="retry">Retry</string>
+    <string name="cancel">Cancel</string>
+    <string name="open_code_scanner">Opening Google Code Scanner…</string>
+    <string name="scanner_tap_retry">Scanner is ready. Tap Retry.</string>
+    <string name="scan_no_data">No data in barcode</string>
+    <string name="scan_canceled">Scan canceled</string>
+    <string name="scan_error">Scanner error</string>
+    <string name="scan_timeout">Scanner timeout</string>
+    <string name="scan_not_ready">Barcode UI not ready. Try again.</string>
+    <string name="scan_failed_code">Scanner failed (code=%1$d)</string>
+    <string name="scan_failed_generic">Failed to start scanner</string>
+    <string name="game_not_found">Game not found</string>
+    <string name="name">Name</string>
+    <string name="barcode">Barcode</string>
+    <string name="status">Status</string>
+    <string name="save_changes">Save Changes</string>
+    <string name="saved_to_downloads">Saved to Downloads/Barcodes</string>
+    <string name="failed_to_save_barcode">Failed to save barcode</string>
+    <string name="save_to_phone">Save to phone</string>
+    <string name="switched_to_preview">Switched to %1$s preview</string>
+    <string name="use_barcode_kind">Use %1$s</string>
+    <string name="generating_barcode_preview">Generating barcode preview…</string>
+    <string name="try_again">Try again</string>
+    <string name="no_games_yet">No games yet</string>
+    <string name="add_your_first_game">Add your first game from in the Add Game page</string>
+    <string name="login_continue_google">Continue with Google</string>
+    <string name="login_signed_in">Signed in!</string>
+    <string name="login_failed">Sign-in failed: %1$s</string>
+    <string name="login_failed_generic">Sign-in failed</string>
+    <string name="search_by_name">Search by name</string>
+    <string name="scan_barcode">Scan barcode</string>
+    <string name="no_results_for">No results for “%1$s”.</string>
+    <!-- Import UI -->
+    <string name="bulk_actions_title">Bulk actions</string>
+    <string name="import_button_label">Import multiple from CSV</string>
+    <string name="importing_with_count">Importing… %1$d</string>
+    <plurals name="import_success_count">
+        <item quantity="one">Imported %1$d item successfully</item>
+        <item quantity="other">Imported %1$d items successfully</item>
+    </plurals>
+    <plurals name="import_failed_after_count">
+        <item quantity="one">Import failed after %1$d item</item>
+        <item quantity="other">Import failed after %1$d items</item>
+    </plurals>
+
+    <!-- Notifications -->
+    <string name="import_channel_name">Bulk Import</string>
+    <string name="import_notification_title">@string/app_name</string>
+    <string name="import_notification_running">Importing…</string>
+    <string name="import_notification_running_with_count">Importing… %1$d</string>
+
+
+</resources>

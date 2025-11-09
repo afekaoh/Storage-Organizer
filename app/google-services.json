@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "204411080827",
+    "project_id": "storage-organizer-cefde",
+    "storage_bucket": "storage-organizer-cefde.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:204411080827:android:93f651812af4ed8489d2de",
+        "android_client_info": {
+          "package_name": "com.adam.storageorganizer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "204411080827-bnjmf44loc3artm9fkg91pnlul3le5oj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.adam.storageorganizer",
+            "certificate_hash": "6c1c9f404db11cfb22f2ab5fa1cc15c541db0f24"
+          }
+        },
+        {
+          "client_id": "204411080827-gfft1c18ds1a47i7uueo6u2j4jinn0gf.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCMUWMzkkDvVdGN07FGbEryFbNknJeEQK4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "204411080827-gfft1c18ds1a47i7uueo6u2j4jinn0gf.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
